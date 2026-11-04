@@ -8,14 +8,14 @@
   <a href="https://github.com/netflixscreenservicestore-rgb">
     <img src="https://img.shields.io/badge/Status-Open_for_Projects-brightgreen?style=for-the-badge&logo=github" alt="Status" />
   </a>
-  <a href="https://n8n.io">
-    <img src="https://img.shields.io/badge/Automation-n8n_Expert-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <a href="https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382">
+    <img src="https://img.shields.io/badge/n8n-Certified_QS101-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   </a>
-  <a href="https://fastapi.tiangolo.com">
-    <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <a href="https://github.com/netflixscreenservicestore-rgb/Certificates">
+    <img src="https://img.shields.io/badge/Anthropic-Certified_Claude_101-19C37D?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
   </a>
-  <a href="https://scikit-learn.org">
-    <img src="https://img.shields.io/badge/AI-Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="ML" />
+  <a href="https://github.com/netflixscreenservicestore-rgb/Certificates">
+    <img src="https://img.shields.io/badge/IEEE-Prompt_Engineering_Award-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE" />
   </a>
 </p>
 
@@ -31,6 +31,19 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
 - 💬 **Ask me about:** n8n architecture, FastAPI & Scikit-Learn deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
 - 📫 **Reach Me:** [faisal454213@gmail.com](mailto:faisal454213@gmail.com)
+
+---
+
+### 📜 Verified Certifications & Honors
+
+| Credential | Issuer | Verification / Link | Key Skills |
+|:---|:---:|:---|:---|
+| **n8n Quickstart (QS101)** | `n8n Academy` | [🔗 Verify Online](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382) • [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/n8n-quickstart-certification.pdf) | Node Orchestration, Webhooks, API Chaining |
+| **Claude 101** | `Anthropic Academy` | [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-claude-101-certification.pdf) (`5k9mn6fgw5gb-1785459227`) | Prompt Architectures, XML Formatting, LLM Reasoning |
+| **AI Fluency: Framework & Foundations** | `Anthropic Academy` *(w/ UCC & HEA)* | [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-ai-fluency-framework-certification.pdf) (`nw726o6ncin5-1785531454`) | Multi-Model Architecture, AI Evaluation |
+| **Prompt Engineering Excellence** | `IEEE & Univ. of South Asia` | [🖼️ Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/ieee-usa-prompt-engineering-certification.jpeg) | Few-Shot Prompting, Competition Excellence |
+
+👉 *Full credentials matrix and PDF artifacts available in [**netflixscreenservicestore-rgb/Certificates**](https://github.com/netflixscreenservicestore-rgb/Certificates).*
 
 ---
 
@@ -85,8 +98,8 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 | **[n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite)** | `Automation Suite` | 14 production-grade sanitized n8n workflows for lead generation, YouTube outreach, and vulnerability auditing. | `n8n` `Groq AI` `Gemini` `Sheets` |
 | **[deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend)** | `University Research / ML` | FastAPI microservice with Scikit-Learn Logistic Regression pipeline for multimodal media manipulation classification. | `FastAPI` `Python` `Scikit-Learn` `Render` |
 | **[deepfake-detection-frontend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-frontend)** | `University Research / Web` | Cyberpunk-themed forensic web application for real-time artifact analysis and probability breakdown. | `HTML5` `CSS3` `JavaScript` `Vercel` |
+| **[Certificates](https://github.com/netflixscreenservicestore-rgb/Certificates)** | `Credentials` | Official repository of verified professional certifications and academic honors tied to production code. | `n8n Academy` `Anthropic` `IEEE` |
 | **[website-vulnerability-audit-n8n](https://github.com/netflixscreenservicestore-rgb/website-vulnerability-audit-n8n)** | `Automation` | Automated security headers & Core Web Vitals auditor generating AI-tailored client pitches. | `n8n` `PageSpeed API` `Groq LLaMA` |
-| **[youtube-lead-generation-n8n](https://github.com/netflixscreenservicestore-rgb/youtube-lead-generation-n8n)** | `Automation` | Automated creator scraper with pagination loop, bio contact extraction, and Google Sheets sync. | `n8n` `YouTube Data API v3` |
 
 ---
 
