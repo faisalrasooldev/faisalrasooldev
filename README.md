@@ -5,6 +5,9 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+Automation+Engineer;Workflow+Architect+%7C+n8n+Specialist;Machine+Learning+%26+Deepfake+Detection;Building+Scalable+LLM+Pipelines)](https://git.io/typing-svg)
 
 <p align="center">
+    <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/netflixscreenservicestore-rgb">
     <img src="https://img.shields.io/badge/Status-Open_for_Projects-brightgreen?style=for-the-badge&logo=github" alt="Status" />
   </a>
@@ -30,6 +33,7 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 - 🔭 **Currently Building:** Enterprise-grade multi-agent n8n workflows & deepfake detection systems.
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
 - 💬 **Ask me about:** n8n architecture, FastAPI & Scikit-Learn deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
+- 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/)
 - 📫 **Reach Me:** [faisal454213@gmail.com](mailto:faisal454213@gmail.com)
 
 ---
