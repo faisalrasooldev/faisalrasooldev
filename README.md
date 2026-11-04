@@ -34,16 +34,44 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 
 ---
 
-### 📜 Verified Certifications & Honors
+### 📜 Verified Certifications & Visual Gallery
 
-| Credential | Issuer | Verification / Link | Key Skills |
-|:---|:---:|:---|:---|
-| **n8n Quickstart (QS101)** | `n8n Academy` | [🔗 Verify Online](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382) • [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/n8n-quickstart-certification.pdf) | Node Orchestration, Webhooks, API Chaining |
-| **Claude 101** | `Anthropic Academy` | [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-claude-101-certification.pdf) (`5k9mn6fgw5gb-1785459227`) | Prompt Architectures, XML Formatting, LLM Reasoning |
-| **AI Fluency: Framework & Foundations** | `Anthropic Academy` *(w/ UCC & HEA)* | [📄 Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/anthropic-ai-fluency-framework-certification.pdf) (`nw726o6ncin5-1785531454`) | Multi-Model Architecture, AI Evaluation |
-| **Prompt Engineering Excellence** | `IEEE & Univ. of South Asia` | [🖼️ Certificate](https://github.com/netflixscreenservicestore-rgb/Certificates/blob/main/assets/ieee-usa-prompt-engineering-certification.jpeg) | Few-Shot Prompting, Competition Excellence |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382">
+        <img src="assets/n8n-quickstart-certification.png" alt="n8n Quickstart Certification" width="100%" />
+      </a>
+      <br />
+      <strong>n8n Quickstart (QS101)</strong> — [🔗 Verify Online](https://learn.n8n.io/certificates/198ae1297cb34b74b6f3c5cde216a382)
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/anthropic-claude-101-certification.pdf">
+        <img src="assets/anthropic-claude-101-certification.png" alt="Anthropic Claude 101" width="100%" />
+      </a>
+      <br />
+      <strong>Claude 101</strong> — Anthropic Academy (`5k9mn6fgw5gb-1785459227`)
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="assets/anthropic-ai-fluency-framework-certification.pdf">
+        <img src="assets/anthropic-ai-fluency-framework-certification.png" alt="Anthropic AI Fluency" width="100%" />
+      </a>
+      <br />
+      <strong>AI Fluency: Framework & Foundations</strong> — Anthropic
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/ieee-usa-prompt-engineering-certification.jpeg">
+        <img src="assets/ieee-usa-prompt-engineering-certification.jpeg" alt="IEEE Prompt Engineering" width="100%" />
+      </a>
+      <br />
+      <strong>Prompt Engineering Excellence</strong> — IEEE & Univ. of South Asia
+    </td>
+  </tr>
+</table>
 
-👉 *Full credentials matrix and PDF artifacts available in [**netflixscreenservicestore-rgb/Certificates**](https://github.com/netflixscreenservicestore-rgb/Certificates).*
+👉 *Detailed course modules, verification hashes, and applied code links available in [**netflixscreenservicestore-rgb/Certificates**](https://github.com/netflixscreenservicestore-rgb/Certificates).*
 
 ---
 
@@ -103,15 +131,10 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 
 ---
 
-### 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=netflixscreenservicestore-rgb&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=netflixscreenservicestore-rgb&layout=compact&theme=radical&hide_border=true" width="48%" />
-</div>
+### 📊 Activity & Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=netflixscreenservicestore-rgb&theme=radical&hide_border=true" width="96%" />
+  <img src="https://streak-stats.demolab.com/?user=netflixscreenservicestore-rgb&theme=radical&hide_border=true" width="90%" alt="GitHub Streak" />
 </p>
 
 ---
