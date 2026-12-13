@@ -32,7 +32,7 @@ I am an **AI Automation Engineer, Junior Engineer (Expert Solution, Gulberg), & 
 
 - 💼 **Current Role:** Junior Engineer & Automation at **Expert Solution (Gulberg, Lahore)**
 - 🔭 **Currently Building:** **Unfake** (privacy-first AI-generated face detector), **FluxCut** (AI video editing studio), and multi-agent n8n workflows.
-- 🎨 **Creative Work:** Graphic Designer & Video Editor on **Fiverr** (`faisalrasool`) — brand visuals, thumbnails, and short-form video edits.
+- 🎨 **Creative Work:** Graphic Designer & Video Editor on [**Fiverr**](https://www.fiverr.com/manojambo) — brand visuals, thumbnails, and short-form video edits.
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
 - 💬 **Ask me about:** n8n architecture, FastAPI & CLIP/YuNet deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
 - 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/faisal-rasool-1a398a455/)
