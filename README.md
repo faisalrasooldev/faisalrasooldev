@@ -32,7 +32,8 @@ I am an **AI Automation Engineer, Junior Engineer (Expert Solution, Gulberg), & 
 
 - 💼 **Current Role:** Junior Engineer & Automation at **Expert Solution (Gulberg, Lahore)**
 - 🔭 **Currently Building:** [**Unfake**](https://huggingface.co/spaces/FaisalRasool/unfake) (live privacy-first AI-generated face detector), **FluxCut** (AI video editing studio), and multi-agent n8n workflows.
-- 🎨 **Creative Work:** Graphic Designer & Video Editor on [**Fiverr**](https://www.fiverr.com/manojambo) — brand visuals, thumbnails, and short-form video edits ([Design Portfolio](https://designs-agency.figma.site/)).
+- 🎨 **Creative & Freelance Track Record:** **3+ years on [Fiverr](https://www.fiverr.com/manojambo)** (Level 2 Seller · 4.9★, 327+ reviews) & **1+ year on Upwork** — [Design Portfolio](https://designs-agency.figma.site/).
+- 🏗️ **Solo Agency Systems:** End-to-end automated cold email outreach, master n8n workflow orchestration, and daily-use AI systems powered by open-weight models.
 - 🤗 **Hugging Face:** [huggingface.co/FaisalRasool](https://huggingface.co/FaisalRasool) (Live Spaces & Agents Course Certified)
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
 - 💬 **Ask me about:** n8n architecture, FastAPI & CLIP/YuNet deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
