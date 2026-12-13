@@ -31,7 +31,7 @@
 I am an **AI Automation Engineer, Junior Engineer (Expert Solution, Gulberg), & Creative Technologist** specializing in autonomous enterprise operations, applied machine learning systems, and high-impact graphic design & video editing (Fiverr).
 
 - 💼 **Current Role:** Junior Engineer & Automation at **Expert Solution (Gulberg, Lahore)**
-- 🔭 **Currently Building:** **Unfake** (privacy-first AI-generated face detector), **FluxCut** (AI video editing studio), and multi-agent n8n workflows.
+- 🔭 **Currently Building:** [**Unfake**](https://huggingface.co/spaces/FaisalRasool/unfake) (live privacy-first AI-generated face detector), **FluxCut** (AI video editing studio), and multi-agent n8n workflows.
 - 🎨 **Creative Work:** Graphic Designer & Video Editor on [**Fiverr**](https://www.fiverr.com/manojambo) — brand visuals, thumbnails, and short-form video edits.
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
 - 💬 **Ask me about:** n8n architecture, FastAPI & CLIP/YuNet deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
@@ -129,7 +129,7 @@ I am an **AI Automation Engineer, Junior Engineer (Expert Solution, Gulberg), & 
 
 | Repository | Category | Description | Key Stack |
 |:---|:---:|:---|:---|
-| **[unfake](https://github.com/netflixscreenservicestore-rgb/unfake)** | `Computer Vision / Forensics` | Privacy-first AI-generated face detector powered by CLIP ViT-L/14, YuNet face detection, and forensic PDF reporting. | `Python` `Starlette` `CLIP ViT-L/14` `YuNet` |
+| **[unfake](https://github.com/netflixscreenservicestore-rgb/unfake)** ([Live Demo](https://huggingface.co/spaces/FaisalRasool/unfake)) | `Computer Vision / Forensics` | Privacy-first AI-generated face detector powered by CLIP ViT-L/14, YuNet face detection, and forensic PDF reporting. | `Python` `Starlette` `CLIP ViT-L/14` `YuNet` |
 | **[n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite)** | `Automation Suite` | 14 production-grade sanitized n8n workflows for lead generation, YouTube outreach, and vulnerability auditing. | `n8n` `Groq AI` `Gemini` `Sheets` |
 | **[deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend)** | `University Research / ML` | FastAPI microservice with Scikit-Learn Logistic Regression pipeline for multimodal media manipulation classification. | `FastAPI` `Python` `Scikit-Learn` `Render` |
 | **[deepfake-detection-frontend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-frontend)** | `University Research / Web` | Cyberpunk-themed forensic web application for real-time artifact analysis and probability breakdown. | `HTML5` `CSS3` `JavaScript` `Vercel` |
