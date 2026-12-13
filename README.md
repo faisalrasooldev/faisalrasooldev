@@ -1,11 +1,11 @@
-# Hi there, I'm Faisal Rasool 👋
+﻿# Hi there, I'm Faisal Rasool 👋
 
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=AI+Automation+Engineer;Workflow+Architect+%7C+n8n+Specialist;Machine+Learning+%26+Deepfake+Detection;Building+Scalable+LLM+Pipelines)](https://git.io/typing-svg)
 
 <p align="center">
-    <a href="https://www.linkedin.com/">
+    <a href="https://www.linkedin.com/in/faisal-rasool-1a398a455/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/netflixscreenservicestore-rgb">
@@ -28,12 +28,14 @@
 
 ### 👨‍💻 About Me
 
-I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing in building autonomous enterprise operations, applied machine learning systems, and high-performance API integrations.
+I am an **AI Automation Engineer, Junior Engineer (Expert Solution, Gulberg), & Creative Technologist** specializing in autonomous enterprise operations, applied machine learning systems, and high-impact graphic design & video editing (Fiverr).
 
-- 🔭 **Currently Building:** Enterprise-grade multi-agent n8n workflows & deepfake detection systems.
+- 💼 **Current Role:** Junior Engineer & Automation at **Expert Solution (Gulberg, Lahore)**
+- 🔭 **Currently Building:** **Unfake** (privacy-first AI-generated face detector), **FluxCut** (AI video editing studio), and multi-agent n8n workflows.
+- 🎨 **Creative Work:** Graphic Designer & Video Editor on **Fiverr** (`faisalrasool`) — brand visuals, thumbnails, and short-form video edits.
 - ⚡ **Core Focus:** Eliminating manual business operations through intelligent API orchestration, multimodal AI analysis, and autonomous LLM pipelines.
-- 💬 **Ask me about:** n8n architecture, FastAPI & Scikit-Learn deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
-- 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/)
+- 💬 **Ask me about:** n8n architecture, FastAPI & CLIP/YuNet deployment, Groq & Gemini API chaining, web scraping, and automated prospecting funnels.
+- 💼 **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/faisal-rasool-1a398a455/)
 - 📫 **Reach Me:** [faisal454213@gmail.com](mailto:faisal454213@gmail.com)
 
 ---
@@ -127,6 +129,7 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 
 | Repository | Category | Description | Key Stack |
 |:---|:---:|:---|:---|
+| **[unfake](https://github.com/netflixscreenservicestore-rgb/unfake)** | `Computer Vision / Forensics` | Privacy-first AI-generated face detector powered by CLIP ViT-L/14, YuNet face detection, and forensic PDF reporting. | `Python` `Starlette` `CLIP ViT-L/14` `YuNet` |
 | **[n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite)** | `Automation Suite` | 14 production-grade sanitized n8n workflows for lead generation, YouTube outreach, and vulnerability auditing. | `n8n` `Groq AI` `Gemini` `Sheets` |
 | **[deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend)** | `University Research / ML` | FastAPI microservice with Scikit-Learn Logistic Regression pipeline for multimodal media manipulation classification. | `FastAPI` `Python` `Scikit-Learn` `Render` |
 | **[deepfake-detection-frontend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-frontend)** | `University Research / Web` | Cyberpunk-themed forensic web application for real-time artifact analysis and probability breakdown. | `HTML5` `CSS3` `JavaScript` `Vercel` |
@@ -146,3 +149,4 @@ I am an **AI Automation Engineer & Full-Stack Workflow Architect** specializing 
 <div align="center">
   <sub>Designed & engineered by Faisal Rasool • Powered by open source & automation ⚡</sub>
 </div>
+
