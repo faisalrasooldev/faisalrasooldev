@@ -16,11 +16,11 @@ I build web applications, n8n workflow automations, open-weight AI tools, and vi
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[unfake](https://github.com/netflixscreenservicestore-rgb/unfake)** | Privacy-first AI-generated face detector using CLIP ViT-L/14, YuNet face detection, EXIF/ELA/FFT checks, and downloadable PDF forensic reports. Images are processed in memory without storage. | Python, Starlette, CLIP ViT-L/14, YuNet | [Live Demo](https://huggingface.co/spaces/FaisalRasool/unfake) |
-| **[muscat-car-service](https://github.com/netflixscreenservicestore-rgb/muscat-car-service)** | Bilingual English and Arabic (RTL) website and interactive Paint Studio for an automotive workshop in Muscat, Oman, with finish previews, before/after comparison, and WhatsApp booking. | React, TypeScript, Vite | [Repo](https://github.com/netflixscreenservicestore-rgb/muscat-car-service) |
-| **[n8n-ai-automation-suite](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite)** | 14 sanitized n8n workflows covering YouTube lead research, website performance/SEO audits, and outreach drafting with Google Sheets logging. | n8n, Groq, Gemini, REST APIs | [Repo](https://github.com/netflixscreenservicestore-rgb/n8n-ai-automation-suite) |
-| **[deepfake-detection-backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend)** | FastAPI microservice with a Scikit-Learn classification pipeline for scoring manipulated media. Paired with [deepfake-detection-frontend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-frontend). | FastAPI, Python, Scikit-Learn | [Backend](https://github.com/netflixscreenservicestore-rgb/deepfake-detection-backend) |
-| **[humanized-interface-architecture](https://github.com/netflixscreenservicestore-rgb/humanized-interface-architecture)** | Notes and layout rules for clean, non-generic web interfaces and frontend engineering. | UI/UX, Documentation | [Repo](https://github.com/netflixscreenservicestore-rgb/humanized-interface-architecture) |
+| **[unfake](https://github.com/faisalrasooldev/unfake)** | Privacy-first AI-generated face detector using CLIP ViT-L/14, YuNet face detection, EXIF/ELA/FFT checks, and downloadable PDF forensic reports. Images are processed in memory without storage. | Python, Starlette, CLIP ViT-L/14, YuNet | [Live Demo](https://huggingface.co/spaces/FaisalRasool/unfake) |
+| **[muscat-car-service](https://github.com/faisalrasooldev/muscat-car-service)** | Bilingual English and Arabic (RTL) website and interactive Paint Studio for an automotive workshop in Muscat, Oman, with finish previews, before/after comparison, and WhatsApp booking. | React, TypeScript, Vite | [Repo](https://github.com/faisalrasooldev/muscat-car-service) |
+| **[n8n-ai-automation-suite](https://github.com/faisalrasooldev/n8n-ai-automation-suite)** | 14 sanitized n8n workflows covering YouTube lead research, website performance/SEO audits, and outreach drafting with Google Sheets logging. | n8n, Groq, Gemini, REST APIs | [Repo](https://github.com/faisalrasooldev/n8n-ai-automation-suite) |
+| **[deepfake-detection-backend](https://github.com/faisalrasooldev/deepfake-detection-backend)** | FastAPI microservice with a Scikit-Learn classification pipeline for scoring manipulated media. Paired with [deepfake-detection-frontend](https://github.com/faisalrasooldev/deepfake-detection-frontend). | FastAPI, Python, Scikit-Learn | [Backend](https://github.com/faisalrasooldev/deepfake-detection-backend) |
+| **[humanized-interface-architecture](https://github.com/faisalrasooldev/humanized-interface-architecture)** | Notes and layout rules for clean, non-generic web interfaces and frontend engineering. | UI/UX, Documentation | [Repo](https://github.com/faisalrasooldev/humanized-interface-architecture) |
 
 Also building **FluxCut / AnimeReel Studio** ([Hugging Face Space](https://huggingface.co/spaces/FaisalRasool/animereel-studio)), an automated short-form video editing tool using librosa, PySceneDetect, and FFmpeg.
 
@@ -28,7 +28,7 @@ Also building **FluxCut / AnimeReel Studio** ([Hugging Face Space](https://huggi
 
 ## Certificates & Honors
 
-Full details and PDFs are in [Certificates](https://github.com/netflixscreenservicestore-rgb/Certificates).
+Full details and PDFs are in [Certificates](https://github.com/faisalrasooldev/Certificates).
 
 <table>
   <tr>
